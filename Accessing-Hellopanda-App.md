@@ -1,5 +1,3 @@
-## Accessing Hellopanda App
-
 1. **Development Application**  
    - **URL**: [https://dev.hellopanda.app](https://dev.hellopanda.app)  
    - This environment is used for testing new features before they are deployed to the main application.  
