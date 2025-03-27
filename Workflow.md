@@ -1,3 +1,5 @@
+
+
 ## Commit Workflow
 
 1. **Clone the Repository**  
@@ -34,3 +36,6 @@
    - **Pull requests to `main` are strictly prohibited.** (unless you are Kenneth or Zi Jia)  
    - All changes must go through `qa`, `frontend`, or `backend` first.  
    - These branches will then be merged into `dev`, and only **fully validated** changes will be merged into `main`.  
+
+## Branch Hierachy
+![hellopanda image](https://github.com/user-attachments/assets/449a000a-d6d1-4e10-906d-0472cf98c6b1)
