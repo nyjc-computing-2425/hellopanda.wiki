@@ -1,3 +1,5 @@
+## Application Access
+
 1. **Development Application**  
    - **URL**: [https://dev.hellopanda.app](https://dev.hellopanda.app)  
    - This environment is used for testing new features before they are deployed to the main application.  
@@ -7,3 +9,7 @@
    - **URL**: [https://hellopanda.app](https://hellopanda.app)  
    - This is the production environment where finalized and fully tested features are available.  
    - Only validated code from the `dev` branch is merged into `main` and deployed here.  
+
+3. **Access Restrictions**  
+   - These domains **cannot be accessed on the school Wi-Fi** due to network restrictions.  
+   - To access the application, use **a mobile hotspot** or **open it on your phone** using mobile data.  
