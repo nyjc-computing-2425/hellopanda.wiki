@@ -4,7 +4,7 @@
    - **URL**: [https://github.com/nyjc-computing-2425/hellopanda.git](https://github.com/nyjc-computing-2425/hellopanda.git)  
    - Use **VSCode** or **Replit** to work on the project.  
 
-   ### Using Replit:
+   **Using Replit:**  
    - Go to [Replit](https://replit.com/).  
    - Click on **"Create Repl"**, then select **"Import from GitHub"**.  
    - Paste the repository URL and import it.  
